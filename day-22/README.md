@@ -15,13 +15,13 @@ Complete this separate page for Assignment 1. Choose fictional content different
 
 ## My explanation
 
-- Fictional activity and intended visitor: TODO
-- What `index.html` contributes: TODO
-- What `style.css` contributes: TODO
-- Element and CSS rule I inspected in DevTools: TODO
-- One responsive choice, where it is in my code, and why it helps: TODO
-- Any repair, retest, or unfinished part: TODO
+- Fictional activity and intended visitor: Welcome To New Orleans
+- What `index.html` contributes: Index is Webpage
+- What `style.css` contributes: Style Webpage
+- Element and CSS rule I inspected in DevTools: I inspected my body element and in Css  my rules for my body
+- One responsive choice, where it is in my code, and why it helps: I used width: auto and max-width:1280 so my webpage can adjust to diffent sceen sizes
+- Any repair, retest, or unfinished part: I repaired my width: from 100% to auto
 
 ## How I opened the page
 
-TODO: Explain the local file route or the Codespaces preview command/path you actually used. Keep credentials and private preview links out of the repository.
+TODO: I Opened index.html from my Level1-week5 folder into google chrome
